@@ -31,7 +31,7 @@ Detalhe em [`design-system/processo-referencia.md`](design-system/processo-refer
 ├── CLAUDE.md                  # entrada para Claude Code (aponta p/ AGENTS.md)
 ├── design-system/             # tokens, paletas, tipografia, componentes,
 │                              # movimento, Three.js, regras anti-IA
-├── skills/                    # 9 skills, cada uma com SKILL.md
+├── skills/                    # 10 skills, cada uma com SKILL.md (inclui metamorfose-3d)
 │   ├── captura-de-referencia/ ├── design-system-builder/
 │   ├── site-builder/          ├── copy-de-conversao/
 │   ├── whatsapp-cta/          ├── seo-local/
