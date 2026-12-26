@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nome do Negócio — Serviço principal em Cidade</title>
+<meta name="description" content="Descrição curta com serviço, cidade e prova real (se houver). Máx. 155 caracteres.">
+<meta property="og:title" content="Nome do Negócio — Serviço principal em Cidade">
+<meta property="og:description" content="Descrição curta para compartilhamento.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,600&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- JSON-LD: preencher só com dados reais e trocar o @type pelo subtipo
+     do segmento (Dentist, Restaurant, HairSalon...). Apagar campos sem dado.
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nome do Negócio",
+ "address":{"@type":"PostalAddress","streetAddress":"","addressLocality":"Cidade","addressCountry":"BR"},
+ "telephone":"+55-00-00000-0000"}
+</script>
+-->
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#">Nome<span>✦</span>Negócio</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#local">Local</a>
+    </nav>
+    <!-- Troque 55DDDNUMERO pelo WhatsApp real do briefing -->
+    <a class="btn btn-whats" target="_blank" rel="noopener"
+       href="https://wa.me/55DDDNUMERO?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar.">Agendar</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO assimétrico: foto + badge de prova real + CTA -->
+  <section class="hero">
+    <div class="ghost-word" aria-hidden="true" data-parallax="0.04">PREMIUM</div>
+    <div class="wrap hero-grid">
+      <div class="mask-wrap">
+        <p class="eyebrow">Segmento · Cidade</p>
+        <h1>
+          <span class="mask"><span>Resultado que</span></span>
+          <span class="mask"><span>você <em>sente</em> na</span></span>
+          <span class="mask"><span>primeira visita.</span></span>
+        </h1>
+        <p class="lead reveal">Frase curta e concreta sobre o que o negócio
+          entrega e para quem — dor do cliente + prova real, sem adjetivo vazio.</p>
+        <div class="hero-actions reveal" data-delay="1">
+          <a class="btn btn-whats magnetic" target="_blank" rel="noopener"
+             href="https://wa.me/55DDDNUMERO?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o.">
+            Agendar pelo WhatsApp <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+        </div>
+      </div>
+      <figure class="hero-photo reveal" data-delay="2" style="margin:0">
+        <!-- Troque pela foto real do negócio -->
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1200&q=80&auto=format&fit=crop"
+             alt="Foto do negócio — substituir pela foto real" fetchpriority="high">
+        <!-- Badge só com dado real do briefing; sem dado, remova o badge -->
+        <figcaption class="badge-proof">
+          <span class="star" aria-hidden="true">★</span> 5,0 · 77 avaliações no Google
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAIXA ROLANTE (conteúdo duplicado p/ loop) -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee">
+      <span>Serviço um ✦</span><span>Serviço dois ✦</span><span>Serviço três ✦</span>
+      <span>Serviço quatro ✦</span><span>Serviço cinco ✦</span>
+      <span>Serviço um ✦</span><span>Serviço dois ✦</span><span>Serviço três ✦</span>
+      <span>Serviço quatro ✦</span><span>Serviço cinco ✦</span>
+    </div>
+  </div>
+
+  <!-- SERVIÇOS -->
+  <section class="section" id="servicos">
+    <div class="wrap">
+      <p class="eyebrow reveal">O que fazemos</p>
+      <h2 class="reveal">Serviços com <em>nome e benefício</em></h2>
+      <p class="lead reveal" data-delay="1">Uma linha de contexto. Preço só entra se for real e autorizado.</p>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>Serviço principal</h3>
+          <p>Benefício concreto em uma ou duas linhas, sem promessa falsa.</p>
+        </article>
+        <article class="card accent reveal" data-delay="1">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>Serviço destaque</h3>
+          <p>O carro-chefe ganha a cor accent e a posição de destaque.</p>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>Terceiro serviço</h3>
+          <p>Varie cor, altura ou largura — nada de três cards idênticos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO ESCURA: depoimentos reais ou diferenciais -->
+  <section class="section section-dark" id="sobre">
+    <div class="wrap">
+      <p class="eyebrow reveal">Quem já veio</p>
+      <h2 class="reveal">Prova, não <em>promessa</em></h2>
+      <!-- Depoimento só real, com fonte. Sem depoimento real, troque por
+           diferenciais concretos do negócio. -->
+      <blockquote class="quote reveal" data-delay="1" style="margin:2rem 0">
+        “Texto real de avaliação do Google, copiado com a fonte.”
+        <footer>Avaliação no Google</footer>
+      </blockquote>
+      <p class="lead reveal" data-delay="2">
+        <strong data-count="77">0</strong> avaliações · atendimento com hora marcada ·
+        bairro/cidade atendida. (Só números reais do briefing.)
+      </p>
+      <a class="btn btn-whats magnetic reveal" data-delay="3" target="_blank" rel="noopener"
+         href="https://wa.me/55DDDNUMERO?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais.">
+        Falar no WhatsApp <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <!-- LOCAL E HORÁRIOS -->
+  <section class="section" id="local">
+    <div class="wrap">
+      <p class="eyebrow reveal">Onde estamos</p>
+      <h2 class="reveal">Perto de você, <em>sem fila</em></h2>
+      <p class="lead reveal" data-delay="1">
+        Endereço completo real · Horários reais de funcionamento.
+      </p>
+      <div class="hero-actions reveal" data-delay="2">
+        <a class="btn btn-ghost" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=ENDERECO+REAL">Como chegar</a>
+        <a class="btn btn-ghost" target="_blank" rel="noopener"
+           href="https://instagram.com/USUARIO">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="big" aria-hidden="true">NOME DO NEGÓCIO</div>
+    <div class="footer-grid">
+      <span>Endereço real · Cidade/UF</span>
+      <span>Horários reais</span>
+      <a target="_blank" rel="noopener"
+         href="https://wa.me/55DDDNUMERO?text=Ol%C3%A1!%20Vim%20pelo%20site.">WhatsApp</a>
+      <a target="_blank" rel="noopener" href="https://instagram.com/USUARIO">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Barra de ação fixa (mobile) -->
+<nav class="action-bar" aria-label="Ações rápidas">
+  <a class="main" target="_blank" rel="noopener"
+     href="https://wa.me/55DDDNUMERO?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar.">WhatsApp</a>
+  <a class="alt" target="_blank" rel="noopener"
+     href="https://www.google.com/maps/search/?api=1&query=ENDERECO+REAL">Como chegar</a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>

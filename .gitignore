@@ -1,0 +1,28 @@
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Dependências e build
+node_modules/
+dist/
+build/
+.cache/
+
+# Segredos — nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Dados de cliente (briefings preenchidos ficam fora do repo público)
+clientes/
+briefings-preenchidos/
+
+# Temporários
+*.log
+tmp/
