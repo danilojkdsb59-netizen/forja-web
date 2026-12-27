@@ -6,6 +6,7 @@ entregas de cada etapa não mudam.
 
 | # | Etapa | Agente | Subagentes | Skill | Entrega que destrava a próxima |
 |---|---|---|---|---|---|
+| 0 | Identidade Express | designer | — | identidade-express | blueprint de uma página fechado (preset/painel/botão/animações do `pack/`) — **antes de qualquer código** |
 | 1 | Briefing | orquestrador | — | — | `briefing-cliente.md` com dados reais + lacunas listadas |
 | 2 | Referências | designer | extrator-de-paleta, tipografo | captura-de-referencia | dissecação escrita de 3–5 referências + assinatura escolhida |
 | 3 | Tokens/skin | designer | extrator-de-paleta, tipografo | design-system-builder | `:root` da skin (paleta nomeada + dupla) |

@@ -1,0 +1,144 @@
+/* FORJA PACK — 50 animações. Uso: class="fx-fade-up". Tokens: --brand. Respeita prefers-reduced-motion. */
+/* Fade Up · entrada · texto e cards subindo ao aparecer */
+.fx-fade-up{animation:fx-fade-up .8s cubic-bezier(.22,1,.36,1) both}
+@keyframes fx-fade-up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+/* Fade Down · entrada · nav e títulos descendo */
+.fx-fade-down{animation:fx-fade-down .8s cubic-bezier(.22,1,.36,1) both}
+@keyframes fx-fade-down{from{opacity:0;transform:translateY(-28px)}to{opacity:1;transform:none}}
+/* Slide Left · entrada · foto entrando da esquerda */
+.fx-slide-left{animation:fx-slide-left .9s cubic-bezier(.22,1,.36,1) both}
+@keyframes fx-slide-left{from{opacity:0;transform:translateX(-56px)}to{opacity:1;transform:none}}
+/* Slide Right · entrada · painel entrando da direita */
+.fx-slide-right{animation:fx-slide-right .9s cubic-bezier(.22,1,.36,1) both}
+@keyframes fx-slide-right{from{opacity:0;transform:translateX(56px)}to{opacity:1;transform:none}}
+/* Scale In · entrada · card de destaque crescendo */
+.fx-scale-in{animation:fx-scale-in .7s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes fx-scale-in{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:scale(1)}}
+/* Blur In · entrada · hero premium desfocando até focar */
+.fx-blur-in{animation:fx-blur-in 1s ease both}
+@keyframes fx-blur-in{from{opacity:0;filter:blur(14px);transform:scale(1.04)}to{opacity:1;filter:blur(0);transform:none}}
+/* Clip Up · entrada · imagem revelada de baixo p/ cima */
+.fx-clip-up{animation:fx-clip-up 1s cubic-bezier(.22,1,.36,1) both}
+@keyframes fx-clip-up{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+/* Clip Side · entrada · imagem revelada da esquerda */
+.fx-clip-side{animation:fx-clip-side 1s cubic-bezier(.22,1,.36,1) both}
+@keyframes fx-clip-side{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+/* Mask Circle · entrada · foto surgindo em círculo */
+.fx-mask-circle{animation:fx-mask-circle 1.1s ease both}
+@keyframes fx-mask-circle{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(75% at 50% 50%)}}
+/* Rotate In · entrada · selo/badge girando ao entrar */
+.fx-rotate-in{animation:fx-rotate-in .8s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes fx-rotate-in{from{opacity:0;transform:rotate(-14deg) scale(.8)}to{opacity:1;transform:none}}
+/* Flip In · entrada · card virando em 3D */
+.fx-flip-in{animation:fx-flip-in .9s ease both;transform-style:preserve-3d}
+@keyframes fx-flip-in{from{opacity:0;transform:perspective(900px) rotateY(38deg)}to{opacity:1;transform:perspective(900px) rotateY(0)}}
+/* Drop In · entrada · elemento caindo com quique leve */
+.fx-drop-in{animation:fx-drop-in .9s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes fx-drop-in{0%{opacity:0;transform:translateY(-64px)}60%{opacity:1;transform:translateY(8px)}100%{transform:none}}
+/* Zoom Soft · entrada · fundo de hero aproximando devagar */
+.fx-zoom-soft{animation:fx-zoom-soft 6s ease both}
+@keyframes fx-zoom-soft{from{transform:scale(1.12)}to{transform:scale(1)}}
+/* Rise Lines · entrada · linhas de título subindo (use em spans) */
+.fx-rise-lines>span{display:block;animation:fx-fade-up .9s cubic-bezier(.22,1,.36,1) both}
+.fx-rise-lines>span:nth-child(1){animation-delay:0ms}
+.fx-rise-lines>span:nth-child(2){animation-delay:110ms}
+.fx-rise-lines>span:nth-child(3){animation-delay:220ms}
+.fx-rise-lines>span:nth-child(4){animation-delay:330ms}
+/* Stagger · entrada · filhos entram em cascata (80ms) */
+.fx-stagger>*{opacity:0;animation:fx-fade-up .8s cubic-bezier(.22,1,.36,1) both}
+.fx-stagger>*:nth-child(1){animation-delay:0ms}
+.fx-stagger>*:nth-child(2){animation-delay:80ms}
+.fx-stagger>*:nth-child(3){animation-delay:160ms}
+.fx-stagger>*:nth-child(4){animation-delay:240ms}
+.fx-stagger>*:nth-child(5){animation-delay:320ms}
+.fx-stagger>*:nth-child(6){animation-delay:400ms}
+.fx-stagger>*:nth-child(7){animation-delay:480ms}
+.fx-stagger>*:nth-child(8){animation-delay:560ms}
+/* Reveal Scroll · scroll · seção aparece no scroll (com IO) */
+.fx-reveal-scroll{opacity:0;transform:translateY(36px);transition:all .9s cubic-bezier(.22,1,.36,1)}.fx-reveal-scroll.is-in{opacity:1;transform:none}
+/* Reveal Left Scroll · scroll · bloco lateral no scroll */
+.fx-reveal-left-scroll{opacity:0;transform:translateX(-44px);transition:all .9s cubic-bezier(.22,1,.36,1)}.fx-reveal-left-scroll.is-in{opacity:1;transform:none}
+/* Reveal Scale Scroll · scroll · imagem cresce no scroll */
+.fx-reveal-scale-scroll{opacity:0;transform:scale(.92);transition:all 1s cubic-bezier(.22,1,.36,1)}.fx-reveal-scale-scroll.is-in{opacity:1;transform:none}
+/* Parallax Slow · scroll · fundo move mais devagar (JS define --py) */
+.fx-parallax-slow{transform:translateY(var(--py,0px));will-change:transform}
+/* Progress Bar · scroll · barra de leitura no topo (JS define --p) */
+.fx-progress-bar{transform:scaleX(var(--p,0));transform-origin:left}
+/* Counter Pop · scroll · número contando com pop no fim */
+.fx-counter-pop{animation:fx-counter-pop .6s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes fx-counter-pop{0%{transform:scale(.7)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+/* Line Grow · scroll · linha/divisor crescendo */
+.fx-line-grow{animation:fx-line-grow 1.2s cubic-bezier(.22,1,.36,1) both;transform-origin:left}
+@keyframes fx-line-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+/* Ken Burns · scroll · foto com zoom lento contínuo */
+.fx-img-kenburns{animation:fx-kenburns 14s ease-in-out infinite alternate}
+@keyframes fx-img-kenburns{from{transform:scale(1) translate(0,0)}to{transform:scale(1.14) translate(-1.5%,1.5%)}}
+/* Sticky Shrink · scroll · header encolhe ao rolar (classe .is-scrolled) */
+.fx-sticky-shrink{transition:all .35s ease}.fx-sticky-shrink.is-scrolled{padding-block:.45rem;box-shadow:0 10px 34px rgb(0 0 0/.14)}
+/* Section Wipe · scroll · seção escura entra com wipe */
+.fx-section-wipe{animation:fx-section-wipe 1s cubic-bezier(.22,1,.36,1) both}
+@keyframes fx-section-wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+/* Marquee · loop · faixa rolante infinita */
+.fx-marquee{display:flex;gap:2.5rem;width:max-content;animation:fx-marquee 22s linear infinite}
+@keyframes fx-marquee{to{transform:translateX(-50%)}}
+/* Marquee Reverse · loop · faixa rolante ao contrário */
+.fx-marquee-reverse{display:flex;gap:2.5rem;width:max-content;animation:fx-marquee-rev 26s linear infinite}
+@keyframes fx-marquee-reverse{from{transform:translateX(-50%)}to{transform:none}}
+/* Float · loop · card/selo flutuando */
+.fx-float{animation:fx-float 5s ease-in-out infinite}
+@keyframes fx-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+/* Float Slow · loop · orbe/forma de fundo flutuando */
+.fx-float-slow{animation:fx-float 9s ease-in-out infinite}
+/* Pulse Ring · loop · anel pulsando no botão WhatsApp */
+.fx-pulse-ring{position:relative}.fx-pulse-ring::after{content:'';position:absolute;inset:0;border-radius:inherit;border:2px solid var(--brand,#c9a227);animation:fx-pulse 2s ease-out infinite;pointer-events:none}
+@keyframes fx-pulse{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(1.28)}}
+/* Shimmer · loop · brilho passando (skeleton/premium) */
+.fx-shimmer{background-size:200% 100%;animation:fx-shimmer 2.4s linear infinite}
+@keyframes fx-shimmer{from{background-position:200% 0}to{background-position:-200% 0}}
+/* Gradient Shift · loop · gradiente vivo se movendo */
+.fx-gradient-shift{background-size:220% 220%;animation:fx-gradient-shift 9s ease infinite}
+@keyframes fx-gradient-shift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+/* Spin Slow · loop · selo circular girando */
+.fx-spin-slow{animation:fx-spin 16s linear infinite}
+@keyframes fx-spin-slow{to{transform:rotate(360deg)}}
+/* Orbit · loop · ponto orbitando um centro */
+.fx-orbit{animation:fx-orbit 7s linear infinite}
+@keyframes fx-orbit{from{transform:rotate(0) translateX(46px) rotate(0)}to{transform:rotate(360deg) translateX(46px) rotate(-360deg)}}
+/* Glow Breathe · loop · brilho respirando atrás do CTA */
+.fx-glow-breathe{animation:fx-glow 3.6s ease-in-out infinite}
+@keyframes fx-glow-breathe{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--brand,#c9a227) 45%,transparent)}50%{box-shadow:0 0 42px 6px color-mix(in srgb,var(--brand,#c9a227) 45%,transparent)}}
+/* Grain Move · loop · grão de filme se mexendo */
+.fx-grain-move{animation:fx-grain 1.2s steps(4) infinite}
+@keyframes fx-grain-move{0%{transform:translate(0,0)}25%{transform:translate(-2%,1%)}50%{transform:translate(1%,-2%)}75%{transform:translate(-1%,2%)}100%{transform:translate(0,0)}}
+/* Hover Lift · hover · card sobe no hover */
+.fx-hover-lift{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}.fx-hover-lift:hover{transform:translateY(-8px);box-shadow:0 24px 48px rgb(0 0 0/.18)}
+/* Hover Tilt · hover · card inclina em 3D no hover */
+.fx-hover-tilt{transition:transform .4s ease}.fx-hover-tilt:hover{transform:perspective(900px) rotateX(4deg) rotateY(-5deg) translateY(-4px)}
+/* Hover Zoom Img · hover · foto dá zoom dentro do card */
+.fx-hover-zoom-img{overflow:hidden}.fx-hover-zoom-img img{transition:transform .8s cubic-bezier(.22,1,.36,1)}.fx-hover-zoom-img:hover img{transform:scale(1.09)}
+/* Hover Shine · hover · brilho varre o botão no hover */
+.fx-hover-shine{position:relative;overflow:hidden}.fx-hover-shine::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgb(255 255 255/.42) 50%,transparent 68%);transform:translateX(-120%);transition:transform .7s ease}.fx-hover-shine:hover::after{transform:translateX(120%)}
+/* Hover Underline · hover · link com sublinhado animado */
+.fx-hover-underline{position:relative;text-decoration:none}.fx-hover-underline::after{content:'';position:absolute;left:0;bottom:-3px;height:2px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .4s cubic-bezier(.22,1,.36,1)}.fx-hover-underline:hover::after{transform:scaleX(1);transform-origin:left}
+/* Hover Arrow · hover · seta desliza no hover do botão */
+.fx-hover-arrow{display:inline-flex;align-items:center;gap:.5rem}.fx-hover-arrow .fx-arrow{transition:transform .3s ease}.fx-hover-arrow:hover .fx-arrow{transform:translateX(5px)}
+/* Hover Magnetic · hover · botão magnético (JS move --mx/--my) */
+.fx-hover-magnetic{transform:translate(var(--mx,0px),var(--my,0px));transition:transform .25s ease}
+/* Hover Border Draw · hover · borda se desenha no hover */
+.fx-hover-border-draw{position:relative}.fx-hover-border-draw::before{content:'';position:absolute;inset:0;border:1.5px solid var(--brand,#c9a227);border-radius:inherit;clip-path:inset(0 100% 100% 0);transition:clip-path .55s cubic-bezier(.22,1,.36,1)}.fx-hover-border-draw:hover::before{clip-path:inset(0 0 0 0)}
+/* Press · hover · botão afunda ao clicar */
+.fx-press{transition:transform .12s ease}.fx-press:active{transform:scale(.96)}
+/* Wiggle · hover · ícone balança chamando atenção */
+.fx-wiggle{animation:fx-wiggle 2.8s ease-in-out infinite}
+@keyframes fx-wiggle{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-7deg)}94%{transform:rotate(7deg)}98%{transform:rotate(-4deg)}}
+/* Type Caret · texto · cursor de digitação piscando */
+.fx-type-caret{border-right:2px solid currentColor;animation:fx-caret 1s steps(1) infinite}
+@keyframes fx-type-caret{50%{border-color:transparent}}
+/* Word Swap · texto · palavra trocando no título (JS alterna) */
+.fx-word-swap{display:inline-block;animation:fx-word-swap .55s cubic-bezier(.22,1,.36,1) both}
+@keyframes fx-word-swap{from{opacity:0;transform:translateY(60%) rotateX(50deg)}to{opacity:1;transform:none}}
+/* Text Gradient · texto · título com gradiente animado */
+.fx-text-gradient{-webkit-background-clip:text;background-clip:text;color:transparent;background-size:220% 220%;animation:fx-gradient-shift 8s ease infinite}
+/* Highlight Sweep · texto · marca-texto varrendo a palavra */
+.fx-highlight-sweep{background-image:linear-gradient(color-mix(in srgb,var(--brand,#c9a227) 38%,transparent),color-mix(in srgb,var(--brand,#c9a227) 38%,transparent));background-repeat:no-repeat;background-size:0% 42%;background-position:0 88%;transition:background-size .8s cubic-bezier(.22,1,.36,1)}.fx-highlight-sweep.is-in,.fx-highlight-sweep:hover{background-size:100% 42%}
+@media (prefers-reduced-motion:reduce){[class*='fx-']{animation:none!important;transition:none!important}}

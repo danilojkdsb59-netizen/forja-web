@@ -1,0 +1,1006 @@
+{
+ "versao": "1.0",
+ "regra": "escolher, nao inventar: 1 preset ou 1 painel + 1 botao + 3 componentes + 5 animacoes",
+ "animacoes": [
+  {
+   "classe": "fx-fade-up",
+   "nome": "Fade Up",
+   "categoria": "entrada",
+   "uso": "texto e cards subindo ao aparecer"
+  },
+  {
+   "classe": "fx-fade-down",
+   "nome": "Fade Down",
+   "categoria": "entrada",
+   "uso": "nav e títulos descendo"
+  },
+  {
+   "classe": "fx-slide-left",
+   "nome": "Slide Left",
+   "categoria": "entrada",
+   "uso": "foto entrando da esquerda"
+  },
+  {
+   "classe": "fx-slide-right",
+   "nome": "Slide Right",
+   "categoria": "entrada",
+   "uso": "painel entrando da direita"
+  },
+  {
+   "classe": "fx-scale-in",
+   "nome": "Scale In",
+   "categoria": "entrada",
+   "uso": "card de destaque crescendo"
+  },
+  {
+   "classe": "fx-blur-in",
+   "nome": "Blur In",
+   "categoria": "entrada",
+   "uso": "hero premium desfocando até focar"
+  },
+  {
+   "classe": "fx-clip-up",
+   "nome": "Clip Up",
+   "categoria": "entrada",
+   "uso": "imagem revelada de baixo p/ cima"
+  },
+  {
+   "classe": "fx-clip-side",
+   "nome": "Clip Side",
+   "categoria": "entrada",
+   "uso": "imagem revelada da esquerda"
+  },
+  {
+   "classe": "fx-mask-circle",
+   "nome": "Mask Circle",
+   "categoria": "entrada",
+   "uso": "foto surgindo em círculo"
+  },
+  {
+   "classe": "fx-rotate-in",
+   "nome": "Rotate In",
+   "categoria": "entrada",
+   "uso": "selo/badge girando ao entrar"
+  },
+  {
+   "classe": "fx-flip-in",
+   "nome": "Flip In",
+   "categoria": "entrada",
+   "uso": "card virando em 3D"
+  },
+  {
+   "classe": "fx-drop-in",
+   "nome": "Drop In",
+   "categoria": "entrada",
+   "uso": "elemento caindo com quique leve"
+  },
+  {
+   "classe": "fx-zoom-soft",
+   "nome": "Zoom Soft",
+   "categoria": "entrada",
+   "uso": "fundo de hero aproximando devagar"
+  },
+  {
+   "classe": "fx-rise-lines",
+   "nome": "Rise Lines",
+   "categoria": "entrada",
+   "uso": "linhas de título subindo (use em spans)"
+  },
+  {
+   "classe": "fx-stagger",
+   "nome": "Stagger",
+   "categoria": "entrada",
+   "uso": "filhos entram em cascata (80ms)"
+  },
+  {
+   "classe": "fx-reveal-scroll",
+   "nome": "Reveal Scroll",
+   "categoria": "scroll",
+   "uso": "seção aparece no scroll (com IO)"
+  },
+  {
+   "classe": "fx-reveal-left-scroll",
+   "nome": "Reveal Left Scroll",
+   "categoria": "scroll",
+   "uso": "bloco lateral no scroll"
+  },
+  {
+   "classe": "fx-reveal-scale-scroll",
+   "nome": "Reveal Scale Scroll",
+   "categoria": "scroll",
+   "uso": "imagem cresce no scroll"
+  },
+  {
+   "classe": "fx-parallax-slow",
+   "nome": "Parallax Slow",
+   "categoria": "scroll",
+   "uso": "fundo move mais devagar (JS define --py)"
+  },
+  {
+   "classe": "fx-progress-bar",
+   "nome": "Progress Bar",
+   "categoria": "scroll",
+   "uso": "barra de leitura no topo (JS define --p)"
+  },
+  {
+   "classe": "fx-counter-pop",
+   "nome": "Counter Pop",
+   "categoria": "scroll",
+   "uso": "número contando com pop no fim"
+  },
+  {
+   "classe": "fx-line-grow",
+   "nome": "Line Grow",
+   "categoria": "scroll",
+   "uso": "linha/divisor crescendo"
+  },
+  {
+   "classe": "fx-img-kenburns",
+   "nome": "Ken Burns",
+   "categoria": "scroll",
+   "uso": "foto com zoom lento contínuo"
+  },
+  {
+   "classe": "fx-sticky-shrink",
+   "nome": "Sticky Shrink",
+   "categoria": "scroll",
+   "uso": "header encolhe ao rolar (classe .is-scrolled)"
+  },
+  {
+   "classe": "fx-section-wipe",
+   "nome": "Section Wipe",
+   "categoria": "scroll",
+   "uso": "seção escura entra com wipe"
+  },
+  {
+   "classe": "fx-marquee",
+   "nome": "Marquee",
+   "categoria": "loop",
+   "uso": "faixa rolante infinita"
+  },
+  {
+   "classe": "fx-marquee-reverse",
+   "nome": "Marquee Reverse",
+   "categoria": "loop",
+   "uso": "faixa rolante ao contrário"
+  },
+  {
+   "classe": "fx-float",
+   "nome": "Float",
+   "categoria": "loop",
+   "uso": "card/selo flutuando"
+  },
+  {
+   "classe": "fx-float-slow",
+   "nome": "Float Slow",
+   "categoria": "loop",
+   "uso": "orbe/forma de fundo flutuando"
+  },
+  {
+   "classe": "fx-pulse-ring",
+   "nome": "Pulse Ring",
+   "categoria": "loop",
+   "uso": "anel pulsando no botão WhatsApp"
+  },
+  {
+   "classe": "fx-shimmer",
+   "nome": "Shimmer",
+   "categoria": "loop",
+   "uso": "brilho passando (skeleton/premium)"
+  },
+  {
+   "classe": "fx-gradient-shift",
+   "nome": "Gradient Shift",
+   "categoria": "loop",
+   "uso": "gradiente vivo se movendo"
+  },
+  {
+   "classe": "fx-spin-slow",
+   "nome": "Spin Slow",
+   "categoria": "loop",
+   "uso": "selo circular girando"
+  },
+  {
+   "classe": "fx-orbit",
+   "nome": "Orbit",
+   "categoria": "loop",
+   "uso": "ponto orbitando um centro"
+  },
+  {
+   "classe": "fx-glow-breathe",
+   "nome": "Glow Breathe",
+   "categoria": "loop",
+   "uso": "brilho respirando atrás do CTA"
+  },
+  {
+   "classe": "fx-grain-move",
+   "nome": "Grain Move",
+   "categoria": "loop",
+   "uso": "grão de filme se mexendo"
+  },
+  {
+   "classe": "fx-hover-lift",
+   "nome": "Hover Lift",
+   "categoria": "hover",
+   "uso": "card sobe no hover"
+  },
+  {
+   "classe": "fx-hover-tilt",
+   "nome": "Hover Tilt",
+   "categoria": "hover",
+   "uso": "card inclina em 3D no hover"
+  },
+  {
+   "classe": "fx-hover-zoom-img",
+   "nome": "Hover Zoom Img",
+   "categoria": "hover",
+   "uso": "foto dá zoom dentro do card"
+  },
+  {
+   "classe": "fx-hover-shine",
+   "nome": "Hover Shine",
+   "categoria": "hover",
+   "uso": "brilho varre o botão no hover"
+  },
+  {
+   "classe": "fx-hover-underline",
+   "nome": "Hover Underline",
+   "categoria": "hover",
+   "uso": "link com sublinhado animado"
+  },
+  {
+   "classe": "fx-hover-arrow",
+   "nome": "Hover Arrow",
+   "categoria": "hover",
+   "uso": "seta desliza no hover do botão"
+  },
+  {
+   "classe": "fx-hover-magnetic",
+   "nome": "Hover Magnetic",
+   "categoria": "hover",
+   "uso": "botão magnético (JS move --mx/--my)"
+  },
+  {
+   "classe": "fx-hover-border-draw",
+   "nome": "Hover Border Draw",
+   "categoria": "hover",
+   "uso": "borda se desenha no hover"
+  },
+  {
+   "classe": "fx-press",
+   "nome": "Press",
+   "categoria": "hover",
+   "uso": "botão afunda ao clicar"
+  },
+  {
+   "classe": "fx-wiggle",
+   "nome": "Wiggle",
+   "categoria": "hover",
+   "uso": "ícone balança chamando atenção"
+  },
+  {
+   "classe": "fx-type-caret",
+   "nome": "Type Caret",
+   "categoria": "texto",
+   "uso": "cursor de digitação piscando"
+  },
+  {
+   "classe": "fx-word-swap",
+   "nome": "Word Swap",
+   "categoria": "texto",
+   "uso": "palavra trocando no título (JS alterna)"
+  },
+  {
+   "classe": "fx-text-gradient",
+   "nome": "Text Gradient",
+   "categoria": "texto",
+   "uso": "título com gradiente animado"
+  },
+  {
+   "classe": "fx-highlight-sweep",
+   "nome": "Highlight Sweep",
+   "categoria": "texto",
+   "uso": "marca-texto varrendo a palavra"
+  }
+ ],
+ "paineis": [
+  {
+   "classe": "st-panel-glass-claro",
+   "nome": "Glass Claro",
+   "uso": "vidro fosco sobre foto"
+  },
+  {
+   "classe": "st-panel-glass-escuro",
+   "nome": "Glass Escuro",
+   "uso": "vidro sobre fundo escuro"
+  },
+  {
+   "classe": "st-panel-editorial",
+   "nome": "Editorial",
+   "uso": "revista: borda fina, sem sombra"
+  },
+  {
+   "classe": "st-panel-brutalista",
+   "nome": "Brutalista",
+   "uso": "borda grossa + sombra dura"
+  },
+  {
+   "classe": "st-panel-brutalista-cor",
+   "nome": "Brutalista Cor",
+   "uso": "sombra dura na cor da marca"
+  },
+  {
+   "classe": "st-panel-premium-escuro",
+   "nome": "Premium Escuro",
+   "uso": "preto quente + fio dourado"
+  },
+  {
+   "classe": "st-panel-champagne",
+   "nome": "Champagne",
+   "uso": "marfim + champagne suave"
+  },
+  {
+   "classe": "st-panel-papel",
+   "nome": "Papel",
+   "uso": "textura de papel, sombra macia"
+  },
+  {
+   "classe": "st-panel-flutuante",
+   "nome": "Flutuante",
+   "uso": "sombra grande, parece voar"
+  },
+  {
+   "classe": "st-panel-recortado",
+   "nome": "Recortado",
+   "uso": "canto cortado diagonal"
+  },
+  {
+   "classe": "st-panel-arco",
+   "nome": "Arco",
+   "uso": "topo em arco (clínica/beauty)"
+  },
+  {
+   "classe": "st-panel-moldura-dupla",
+   "nome": "Moldura Dupla",
+   "uso": "filete interno clássico"
+  },
+  {
+   "classe": "st-panel-gradiente-marca",
+   "nome": "Gradiente Marca",
+   "uso": "fundo na cor da marca"
+  },
+  {
+   "classe": "st-panel-gradiente-suave",
+   "nome": "Gradiente Suave",
+   "uso": "lavagem de cor delicada"
+  },
+  {
+   "classe": "st-panel-neon",
+   "nome": "Neon",
+   "uso": "contorno luminoso dark"
+  },
+  {
+   "classe": "st-panel-retro",
+   "nome": "Retrô",
+   "uso": "creme, borda marrom, raio pequeno"
+  },
+  {
+   "classe": "st-panel-minimal-linha",
+   "nome": "Minimal Linha",
+   "uso": "só linha divisória, sem caixa"
+  },
+  {
+   "classe": "st-panel-numero-gigante",
+   "nome": "Número Gigante",
+   "uso": "fundo com número enorme (use ::before data-n)"
+  },
+  {
+   "classe": "st-panel-foto-overlay",
+   "nome": "Foto Overlay",
+   "uso": "texto sobre foto com véu"
+  },
+  {
+   "classe": "st-panel-split",
+   "nome": "Split",
+   "uso": "metade cor, metade branco"
+  },
+  {
+   "classe": "st-panel-ticket",
+   "nome": "Ticket",
+   "uso": "cupom com picote lateral"
+  },
+  {
+   "classe": "st-panel-bento",
+   "nome": "Bento",
+   "uso": "grade bento, raio grande"
+  },
+  {
+   "classe": "st-panel-bento-escuro",
+   "nome": "Bento Escuro",
+   "uso": "bento dark premium"
+  },
+  {
+   "classe": "st-panel-clay",
+   "nome": "Clay",
+   "uso": "fofo, sombra interna (claymorphism)"
+  },
+  {
+   "classe": "st-panel-neumorfismo",
+   "nome": "Neumorfismo",
+   "uso": "relevo suave monocromático"
+  },
+  {
+   "classe": "st-panel-outline-marca",
+   "nome": "Outline Marca",
+   "uso": "contorno forte na marca"
+  },
+  {
+   "classe": "st-panel-sombra-colorida",
+   "nome": "Sombra Colorida",
+   "uso": "sombra difusa na cor"
+  },
+  {
+   "classe": "st-panel-faixa-topo",
+   "nome": "Faixa Topo",
+   "uso": "barra da marca no topo"
+  },
+  {
+   "classe": "st-panel-faixa-lateral",
+   "nome": "Faixa Lateral",
+   "uso": "barra da marca à esquerda"
+  },
+  {
+   "classe": "st-panel-pontilhado",
+   "nome": "Pontilhado",
+   "uso": "fundo de pontinhos"
+  },
+  {
+   "classe": "st-panel-grade-blueprint",
+   "nome": "Grade Blueprint",
+   "uso": "grade técnica de projeto"
+  },
+  {
+   "classe": "st-panel-madeira-escura",
+   "nome": "Madeira Escura",
+   "uso": "marrom profundo (barbearia)"
+  },
+  {
+   "classe": "st-panel-verde-botanico",
+   "nome": "Verde Botânico",
+   "uso": "verde folha + creme"
+  },
+  {
+   "classe": "st-panel-terracota",
+   "nome": "Terracota",
+   "uso": "barro quente (restaurante)"
+  },
+  {
+   "classe": "st-panel-azul-profundo",
+   "nome": "Azul Profundo",
+   "uso": "azul-marinho institucional"
+  },
+  {
+   "classe": "st-panel-rosa-suave",
+   "nome": "Rosa Suave",
+   "uso": "beauty delicado"
+  },
+  {
+   "classe": "st-panel-preto-fosco",
+   "nome": "Preto Fosco",
+   "uso": "matte black minimal"
+  },
+  {
+   "classe": "st-panel-branco-puro",
+   "nome": "Branco Puro",
+   "uso": "clean absoluto, sombra mínima"
+  },
+  {
+   "classe": "st-panel-inclinado",
+   "nome": "Inclinado",
+   "uso": "leve rotação editorial"
+  },
+  {
+   "classe": "st-panel-empilhado",
+   "nome": "Empilhado",
+   "uso": "cartas empilhadas atrás"
+  }
+ ],
+ "botoes": [
+  {
+   "classe": "st-btn-primario",
+   "nome": "Primário",
+   "uso": "CTA principal sólido"
+  },
+  {
+   "classe": "st-btn-pill",
+   "nome": "Pill",
+   "uso": "cápsula moderna"
+  },
+  {
+   "classe": "st-btn-outline",
+   "nome": "Outline",
+   "uso": "contorno, fundo transparente"
+  },
+  {
+   "classe": "st-btn-outline-marca",
+   "nome": "Outline Marca",
+   "uso": "contorno na cor da marca"
+  },
+  {
+   "classe": "st-btn-fantasma",
+   "nome": "Fantasma",
+   "uso": "só texto + seta"
+  },
+  {
+   "classe": "st-btn-whatsapp",
+   "nome": "WhatsApp",
+   "uso": "verde oficial, ação direta"
+  },
+  {
+   "classe": "st-btn-whatsapp-flutuante",
+   "nome": "WhatsApp Flutuante",
+   "uso": "círculo fixo no canto"
+  },
+  {
+   "classe": "st-btn-gradiente",
+   "nome": "Gradiente",
+   "uso": "gradiente da marca"
+  },
+  {
+   "classe": "st-btn-brutalista",
+   "nome": "Brutalista",
+   "uso": "borda + sombra dura"
+  },
+  {
+   "classe": "st-btn-editorial",
+   "nome": "Editorial",
+   "uso": "caixa alta espaçada, fio embaixo"
+  },
+  {
+   "classe": "st-btn-glass",
+   "nome": "Glass",
+   "uso": "vidro sobre foto"
+  },
+  {
+   "classe": "st-btn-escuro-premium",
+   "nome": "Escuro Premium",
+   "uso": "preto + dourado"
+  },
+  {
+   "classe": "st-btn-suave",
+   "nome": "Suave",
+   "uso": "fundo lavado da marca"
+  },
+  {
+   "classe": "st-btn-grande-hero",
+   "nome": "Grande Hero",
+   "uso": "CTA gigante do hero"
+  },
+  {
+   "classe": "st-btn-icone-circulo",
+   "nome": "Ícone Círculo",
+   "uso": "botão redondo de ícone"
+  },
+  {
+   "classe": "st-btn-segmentado",
+   "nome": "Segmentado",
+   "uso": "aba ativa de filtro"
+  },
+  {
+   "classe": "st-btn-segmentado-inativo",
+   "nome": "Segmentado Inativo",
+   "uso": "aba inativa de filtro"
+  },
+  {
+   "classe": "st-btn-preco",
+   "nome": "Preço",
+   "uso": "botão de plano/preço"
+  },
+  {
+   "classe": "st-btn-urgencia",
+   "nome": "Urgência",
+   "uso": "vermelho de oferta (uso raro)"
+  },
+  {
+   "classe": "st-btn-neon",
+   "nome": "Neon",
+   "uso": "contorno luminoso"
+  },
+  {
+   "classe": "st-btn-retro",
+   "nome": "Retrô",
+   "uso": "sombra dura marrom"
+  },
+  {
+   "classe": "st-btn-minimal",
+   "nome": "Minimal",
+   "uso": "preto puro, raio zero"
+  },
+  {
+   "classe": "st-btn-arredondado-fofo",
+   "nome": "Arredondado Fofo",
+   "uso": "clay, amigável"
+  },
+  {
+   "classe": "st-btn-duplo",
+   "nome": "Duplo",
+   "uso": "dois CTAs lado a lado (container)"
+  },
+  {
+   "classe": "st-btn-fixo-mobile",
+   "nome": "Fixo Mobile",
+   "uso": "barra de ação fixa embaixo"
+  },
+  {
+   "classe": "st-btn-link-sublinhado",
+   "nome": "Link Sublinhado",
+   "uso": "link de texto elegante"
+  },
+  {
+   "classe": "st-btn-chip",
+   "nome": "Chip",
+   "uso": "etiqueta clicável"
+  },
+  {
+   "classe": "st-btn-play",
+   "nome": "Play",
+   "uso": "play de vídeo circular"
+  },
+  {
+   "classe": "st-btn-seta-quadrada",
+   "nome": "Seta Quadrada",
+   "uso": "seta em quadrado editorial"
+  },
+  {
+   "classe": "st-btn-dourado-metal",
+   "nome": "Dourado Metal",
+   "uso": "metal escovado premium"
+  }
+ ],
+ "componentes": [
+  {
+   "classe": "st-cmp-nav-glass",
+   "nome": "Nav Glass",
+   "uso": "menu flutuante de vidro"
+  },
+  {
+   "classe": "st-cmp-nav-escura",
+   "nome": "Nav Escura",
+   "uso": "menu dark premium"
+  },
+  {
+   "classe": "st-cmp-badge",
+   "nome": "Badge",
+   "uso": "etiqueta de destaque"
+  },
+  {
+   "classe": "st-cmp-badge-escuro",
+   "nome": "Badge Escuro",
+   "uso": "etiqueta sobre foto"
+  },
+  {
+   "classe": "st-cmp-selo-girando",
+   "nome": "Selo Girando",
+   "uso": "selo circular (combine fx-spin-slow)"
+  },
+  {
+   "classe": "st-cmp-input",
+   "nome": "Input",
+   "uso": "campo de formulário limpo"
+  },
+  {
+   "classe": "st-cmp-input-linha",
+   "nome": "Input Linha",
+   "uso": "campo só com linha embaixo"
+  },
+  {
+   "classe": "st-cmp-busca-hero",
+   "nome": "Busca Hero",
+   "uso": "barra de busca flutuante"
+  },
+  {
+   "classe": "st-cmp-preco-destaque",
+   "nome": "Preço Destaque",
+   "uso": "número de preço editorial"
+  },
+  {
+   "classe": "st-cmp-avaliacao",
+   "nome": "Avaliação",
+   "uso": "nota + estrelas"
+  },
+  {
+   "classe": "st-cmp-depoimento",
+   "nome": "Depoimento",
+   "uso": "citação grande editorial"
+  },
+  {
+   "classe": "st-cmp-avatar-anel",
+   "nome": "Avatar Anel",
+   "uso": "foto com anel da marca"
+  },
+  {
+   "classe": "st-cmp-divisor-ornamento",
+   "nome": "Divisor Ornamento",
+   "uso": "linha com losango central"
+  },
+  {
+   "classe": "st-cmp-titulo-eyebrow",
+   "nome": "Título Eyebrow",
+   "uso": "rótulo acima do título"
+  },
+  {
+   "classe": "st-cmp-titulo-gigante",
+   "nome": "Título Gigante",
+   "uso": "H1 editorial enorme"
+  },
+  {
+   "classe": "st-cmp-titulo-italico",
+   "nome": "Título Itálico",
+   "uso": "palavra em itálico serifado"
+  },
+  {
+   "classe": "st-cmp-marquee-faixa",
+   "nome": "Marquee Faixa",
+   "uso": "faixa rolante da marca"
+  },
+  {
+   "classe": "st-cmp-secao-escura",
+   "nome": "Seção Escura",
+   "uso": "bloco dark de contraste"
+  },
+  {
+   "classe": "st-cmp-secao-curva",
+   "nome": "Seção Curva",
+   "uso": "topo curvo orgânico"
+  },
+  {
+   "classe": "st-cmp-grade-bento",
+   "nome": "Grade Bento",
+   "uso": "layout bento responsivo"
+  },
+  {
+   "classe": "st-cmp-lista-check",
+   "nome": "Lista Check",
+   "uso": "benefícios com check"
+  },
+  {
+   "classe": "st-cmp-faq",
+   "nome": "FAQ",
+   "uso": "pergunta em painel"
+  },
+  {
+   "classe": "st-cmp-tabela-preco",
+   "nome": "Tabela Preço",
+   "uso": "linha de preço/serviço"
+  },
+  {
+   "classe": "st-cmp-galeria-mosaico",
+   "nome": "Galeria Mosaico",
+   "uso": "fotos em mosaico"
+  },
+  {
+   "classe": "st-cmp-hero-split",
+   "nome": "Hero Split",
+   "uso": "hero metade texto/metade foto"
+  },
+  {
+   "classe": "st-cmp-hero-centro-foto",
+   "nome": "Hero Centro Foto",
+   "uso": "hero foto cheia + véu"
+  },
+  {
+   "classe": "st-cmp-rodape-escuro",
+   "nome": "Rodapé Escuro",
+   "uso": "footer premium"
+  },
+  {
+   "classe": "st-cmp-cartao-visita",
+   "nome": "Cartão Visita",
+   "uso": "contato tipo cartão"
+  },
+  {
+   "classe": "st-cmp-contagem",
+   "nome": "Contagem",
+   "uso": "bloco de números/estatística"
+  },
+  {
+   "classe": "st-cmp-toast",
+   "nome": "Toast",
+   "uso": "aviso flutuante"
+  }
+ ],
+ "presets": [
+  {
+   "id": "clinica-premium",
+   "nome": "Clínica premium",
+   "segmento": "odontologia/estética",
+   "paleta": "champagne #D9B58A + marfim",
+   "tipografia": "Fraunces + Manrope",
+   "painel": "st-panel-champagne",
+   "botao": "st-btn-escuro-premium",
+   "animacoes": [
+    "fx-blur-in",
+    "fx-reveal-scroll",
+    "fx-float",
+    "fx-hover-lift",
+    "fx-highlight-sweep"
+   ]
+  },
+  {
+   "id": "pizzaria-vinho",
+   "nome": "Pizzaria vinho",
+   "segmento": "pizzaria/restaurante",
+   "paleta": "vinho #5E1224 + dourado + creme",
+   "tipografia": "Playfair Display + Inter Tight",
+   "painel": "st-panel-premium-escuro",
+   "botao": "st-btn-whatsapp",
+   "animacoes": [
+    "fx-fade-up",
+    "fx-marquee",
+    "fx-img-kenburns",
+    "fx-hover-zoom-img",
+    "fx-text-gradient"
+   ]
+  },
+  {
+   "id": "barbearia-dark",
+   "nome": "Barbearia dark",
+   "segmento": "barbearia/tatuagem",
+   "paleta": "preto fosco + cobre",
+   "tipografia": "Archivo Expanded + Archivo",
+   "painel": "st-panel-madeira-escura",
+   "botao": "st-btn-dourado-metal",
+   "animacoes": [
+    "fx-clip-side",
+    "fx-reveal-left-scroll",
+    "fx-grain-move",
+    "fx-hover-shine",
+    "fx-rise-lines"
+   ]
+  },
+  {
+   "id": "imobiliaria-clara",
+   "nome": "Imobiliária clara",
+   "segmento": "imobiliária/arquitetura",
+   "paleta": "marfim + grafite + champagne",
+   "tipografia": "Fraunces + Manrope",
+   "painel": "st-panel-glass-claro",
+   "botao": "st-btn-pill",
+   "animacoes": [
+    "fx-rise-lines",
+    "fx-reveal-scale-scroll",
+    "fx-marquee",
+    "fx-hover-lift",
+    "fx-word-swap"
+   ]
+  },
+  {
+   "id": "advocacia-classica",
+   "nome": "Advocacia clássica",
+   "segmento": "advocacia/contabilidade",
+   "paleta": "azul profundo + dourado fino",
+   "tipografia": "Cormorant Garamond + Source Sans",
+   "painel": "st-panel-moldura-dupla",
+   "botao": "st-btn-editorial",
+   "animacoes": [
+    "fx-fade-down",
+    "fx-line-grow",
+    "fx-float-slow",
+    "fx-hover-underline",
+    "fx-highlight-sweep"
+   ]
+  },
+  {
+   "id": "academia-energia",
+   "nome": "Academia energia",
+   "segmento": "academia/crossfit",
+   "paleta": "preto + verde-limão",
+   "tipografia": "Archivo Black + Archivo",
+   "painel": "st-panel-brutalista-cor",
+   "botao": "st-btn-brutalista",
+   "animacoes": [
+    "fx-drop-in",
+    "fx-marquee-reverse",
+    "fx-pulse-ring",
+    "fx-press",
+    "fx-counter-pop"
+   ]
+  },
+  {
+   "id": "salao-beauty",
+   "nome": "Salão beauty",
+   "segmento": "salão/maquiagem",
+   "paleta": "rosa suave + vinho",
+   "tipografia": "Cormorant + Jost",
+   "painel": "st-panel-arco",
+   "botao": "st-btn-arredondado-fofo",
+   "animacoes": [
+    "fx-mask-circle",
+    "fx-reveal-scroll",
+    "fx-float",
+    "fx-hover-tilt",
+    "fx-text-gradient"
+   ]
+  },
+  {
+   "id": "pet-amigavel",
+   "nome": "Pet amigável",
+   "segmento": "pet shop/veterinário",
+   "paleta": "laranja quente + creme",
+   "tipografia": "Baloo 2 + Nunito Sans",
+   "painel": "st-panel-clay",
+   "botao": "st-btn-arredondado-fofo",
+   "animacoes": [
+    "fx-scale-in",
+    "fx-stagger",
+    "fx-wiggle",
+    "fx-hover-lift",
+    "fx-word-swap"
+   ]
+  },
+  {
+   "id": "loja-editorial",
+   "nome": "Loja editorial",
+   "segmento": "moda/loja",
+   "paleta": "branco puro + preto",
+   "tipografia": "Instrument Serif + Inter Tight",
+   "painel": "st-panel-editorial",
+   "botao": "st-btn-minimal",
+   "animacoes": [
+    "fx-clip-up",
+    "fx-reveal-scroll",
+    "fx-marquee",
+    "fx-hover-zoom-img",
+    "fx-hover-underline"
+   ]
+  },
+  {
+   "id": "tech-neon",
+   "nome": "Tech neon",
+   "segmento": "software/startup",
+   "paleta": "dark azul + ciano",
+   "tipografia": "Space Grotesk + Inter",
+   "painel": "st-panel-neon",
+   "botao": "st-btn-neon",
+   "animacoes": [
+    "fx-blur-in",
+    "fx-gradient-shift",
+    "fx-orbit",
+    "fx-hover-border-draw",
+    "fx-type-caret"
+   ]
+  },
+  {
+   "id": "cafe-retro",
+   "nome": "Café retrô",
+   "segmento": "cafeteria/padaria",
+   "paleta": "creme + marrom + mostarda",
+   "tipografia": "DM Serif + DM Sans",
+   "painel": "st-panel-retro",
+   "botao": "st-btn-retro",
+   "animacoes": [
+    "fx-rotate-in",
+    "fx-stagger",
+    "fx-spin-slow",
+    "fx-hover-lift",
+    "fx-highlight-sweep"
+   ]
+  },
+  {
+   "id": "natureza-botanica",
+   "nome": "Natureza botânica",
+   "segmento": "paisagismo/terapia",
+   "paleta": "verde botânico + areia",
+   "tipografia": "Fraunces + Karla",
+   "painel": "st-panel-verde-botanico",
+   "botao": "st-btn-suave",
+   "animacoes": [
+    "fx-fade-up",
+    "fx-parallax-slow",
+    "fx-float-slow",
+    "fx-hover-lift",
+    "fx-rise-lines"
+   ]
+  }
+ ]
+}

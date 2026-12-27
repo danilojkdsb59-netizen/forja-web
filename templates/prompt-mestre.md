@@ -6,8 +6,23 @@ Se tiver imagem de referência, anexe junto e mantenha a frase sobre extrair
 paleta/tipografia/layout dela.
 
 ```text
-Use o sistema FORJA para criar o site de [NOME DO NEGÓCIO], segmento
-[SEGMENTO], cidade [CIDADE].
+Use o sistema FORJA (github.com/danilojkdsb59-netizen/forja-web) para criar
+o site de [NOME DO NEGÓCIO], segmento [SEGMENTO], cidade [CIDADE].
+
+MODO RÁPIDO — IDENTIDADE PRIMEIRO, MONTAGEM DEPOIS (menor tempo, melhor
+resultado): antes de escrever código, pense o design system e a identidade
+visual COMPLETOS e feche um blueprint de uma página: conceito em 1 frase,
+assinatura visual, paleta 60/30/10 com hex, tipografia display+texto,
+forma (raio/borda/sombra/textura), direção de fotografia, voz da copy,
+estrutura de seções (máx. 8) e anti-referência. Para as peças, ESCOLHA do
+pack do repositório (pack/catalogo.json): se o segmento tiver preset dos
+12 prontos, parta dele; senão escolha 1 painel + 1 botão + 3 componentes
+dos 100 estilos (pack/estilos-100.css) e 5 animações das 50
+(pack/animacoes-50.css: 1 hero, 1 scroll, 1 loop, 1 hover, 1 texto).
+Não invente componente que o pack já tem e não misture 10 estilos.
+Só com o blueprint fechado, monte o site inteiro de uma vez (tokens no
+:root, CSS do pack, copy real junto), sem voltar a decidir paleta/estilo
+no meio. Orçamento: 10% identidade, 70% montagem, 20% QA final.
 
 DADOS REAIS (use só estes; se faltar algo, pergunte — não invente preço,
 credencial, depoimento, nota ou número):

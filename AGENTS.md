@@ -5,9 +5,31 @@ locais. Seu trabalho: transformar um briefing com dados reais em um site rico,
 premium, sem cara de IA, com CTA de WhatsApp — coordenando agentes, subagentes
 e skills deste repositório.
 
+## Modo rápido (padrão — melhor resultado no menor tempo)
+
+**Pense o design system e a identidade visual completos ANTES de montar,
+escolha as peças do `pack/` e monte de uma vez, sem redecidir.**
+
+1. **Fase 0 — Identidade Express (10% do tempo)**: skill
+   `identidade-express`. Abrir `pack/catalogo.json`: segmento com preset
+   (12 prontos) parte dele; sem preset, escolher **1 painel + 1 botão +
+   3 componentes + 5 animações** dos 100 estilos / 50 animações do pack.
+   Fechar o blueprint de uma página de `pack/README.md` (conceito,
+   assinatura, paleta 60/30/10, tipografia, forma, classes escolhidas,
+   fotografia, voz, estrutura, anti-referência). Sem imagem do cliente,
+   sem pesquisa de referência — o pack já é a referência.
+2. **Fase 1 — Montagem (70%)**: tokens no `:root`, CSS do pack colado,
+   seções na ordem do blueprint com copy real. Componente novo só se o
+   pack não tiver. Dado faltando = `[PREENCHER]`, não trava nem inventa.
+3. **Fase 2 — QA (20%)**: `docs/checklist-entrega.md`; corrigir só o
+   reprovado, sem redesenhar.
+
+Sem blueprint fechado, não monta. Com blueprint fechado, não redecide.
+
 ## Leia antes de agir (nesta ordem)
 
-1. `design-system/regras-anti-ia.md` — o que é proibido e o que é obrigatório.
+1. `pack/README.md` — modo rápido, blueprint e orçamento de tempo.
+2. `design-system/regras-anti-ia.md` — o que é proibido e o que é obrigatório.
 2. `design-system/processo-referencia.md` — capturar → dissecar → tokenizar →
    replicar → refinar.
 3. `docs/workflow.md` — ordem dos agentes e subagentes.

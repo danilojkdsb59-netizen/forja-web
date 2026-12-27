@@ -8,6 +8,20 @@ especialistas, template funcional e exemplos por segmento.
 > centralizado genérico, gradiente roxo→azul, três cards iguais ou minimalismo
 > vazio. Dados sempre reais — se faltar um dado, pergunte; não invente.
 
+## Modo rápido + Pack (padrão)
+
+A IA **pensa o design system e a identidade visual completos primeiro**
+(blueprint de uma página), **escolhe as peças prontas do pack** e depois
+monta de uma vez — melhor resultado no menor tempo, sem redecidir no meio.
+
+- **`pack/`** — **50 animações** (`fx-*`), **100 estilos** (`st-*`: 40
+  painéis + 30 botões + 30 componentes), `catalogo.json` com **12 presets
+  de identidade** por segmento e `vitrine.html` para ver tudo funcionando.
+  Os 100 estilos mudam de identidade trocando só `--brand/--ink/--paper`.
+- **Orçamento**: 10% identidade → 70% montagem → 20% QA.
+- Detalhe e blueprint: [`pack/README.md`](pack/README.md) · skill
+  `identidade-express`.
+
 ## O método (5 etapas)
 
 1. **Capturar** — 3–5 referências do mesmo clima (Awwwards, Godly, Land-book,
